@@ -1,2 +1,2 @@
 
-[documentation] (wiki/BuildingAndInstalling.md)
+[documentation] (BuildingAndInstalling.md)
