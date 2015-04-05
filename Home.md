@@ -22,7 +22,7 @@ Google makes the pull requested route unlikely to succeed.
 
 The libkml project was imported from code.google.com using their Export
 to Github tool and then all commits from google/libkml and
-rashadkm/libkml where merged.
+rashadkm/libkml were merged.
 
 All issues from code.google.com have also been imported, thanks to
 GoogleCodeExporter tool.
