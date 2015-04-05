@@ -1,2 +1,1 @@
-
-[documentation] (BuildingAndInstalling.md)
+[docs](https://github.com/libkml/libkml/blob/wiki/BuildingAndInstalling.md)
