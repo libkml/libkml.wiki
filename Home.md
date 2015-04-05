@@ -1,14 +1,29 @@
 This is a forked version of libkml
 
-I imported this from https://code.google.com/p/libkml
+It was imported from https://code.google.com/p/libkml
 
-The motive is there is no other alternative to libkml library. Most of the open source GIS projects use it notably GDAL, OSSIM, OTB. The development of this project has been shelved by the company without any known reason so far. 
+The primary motivation for the fork is the lack of alternatives to the
+libkml library. Most of the open source GIS projects use it, notably
+GDAL, OSSIM, OTB and osgEarth. The development of the libkml project has
+been shelved by Google without any publicly stated reason so far.
 
-We tried to contact libkml guys on googlecode page and failed to have any response. After that the project has also a github page which was more active interms of recent commits. We then tried to contact the developers by creating an issue asking for project status. Other than the discussion with Sebastiaan Couwenberg and myself there was no response from anybody. And we decided to try-keep-this-project-alive by importing it on github.
+Contacting the libkml maintainers on code.google.com failed to get a
+response. Google copied the project from code.google.com to GitHub and
+the GitHub repository was a little more active in terms of commits for a
+short while. Via the GitHub issue (Project status
+#4)[https://github.com/google/libkml/issues/4] another attempt to get
+feedback from Google was made, but other than the discussion between Bas
+Couwenberg and Rashad M and a comment by Simon there was no response
+from anybody else. Because of that the decision was made to attempt to
+revitalize the libkml project with a fork on GitHub.
 
-Instead of forking google/libkml from github, because there is no point in that as the response from google seems obivious with their no-reply.
+The choice for maintaining a fork instead of submitting Pull Requests to
+the google/libkml repository was made because the lack of response from
+Google makes the pull requested route unlikely to succeed.
 
-I imported libkml from googlecode page using their 'Export to Github' tool and then merged all commits from google/libkml and finally my own commits to the project
+The libkml project was imported from code.google.com using their Export
+to Github tool and then all commits from google/libkml and
+rashadkm/libkml where merged.
 
-All issues from googlecode has been imported, thanks to GoogleCodeExporter tool.
-
+All issues from code.google.com have also been imported, thanks to
+GoogleCodeExporter tool.
