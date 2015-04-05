@@ -1,2 +1,2 @@
-[docs](libkml/blob/wiki/yBuildingAndInstalling.md)
+[docs](libkml/blob/wiki/BuildingAndInstalling.md)
 
